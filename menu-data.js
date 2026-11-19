@@ -238,7 +238,7 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 13,
-            "image": "cheese-medium-no-plate-20261013.png"
+            "image": "pastry-cheese-medium-round-20261114.png"
           },
           {
             "size": "كبير",
@@ -255,19 +255,19 @@ window.MENU_DATA = [
           {
             "size": "صغير",
             "price": 6,
-            "image": "zaatar-small-no-plate-20261013.png"
+            "image": "pastry-zaatar-small-round-20261114.png"
           },
           {
             "size": "وسط",
             "price": 11,
-            "image": "zaatar-medium-no-plate-20261013.png"
+            "image": "pastry-zaatar-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 22
           }
         ],
-        "image": "zaatar-small-no-plate-20261013.png",
+        "image": "pastry-zaatar-small-round-20261114.png",
         "imageSize": "صغير",
         "imageKind": "food"
       },
@@ -290,19 +290,19 @@ window.MENU_DATA = [
           {
             "size": "صغير",
             "price": 8,
-            "image": "muhammara-small-no-plate-20261013.png"
+            "image": "pastry-muhammara-small-round-20261114.png"
           },
           {
             "size": "وسط",
             "price": 15,
-            "image": "muhammara-medium-no-plate-20261013.png"
+            "image": "pastry-muhammara-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 25
           }
         ],
-        "image": "muhammara-small-no-plate-20261013.png",
+        "image": "pastry-muhammara-small-round-20261114.png",
         "imageKind": "food",
         "imageSize": "صغير"
       },
@@ -312,19 +312,19 @@ window.MENU_DATA = [
           {
             "size": "صغير",
             "price": 9,
-            "image": "muhammara-small-no-plate-20261013.png"
+            "image": "pastry-muhammara-small-round-20261114.png"
           },
           {
             "size": "وسط",
             "price": 16,
-            "image": "muhammara-medium-no-plate-20261013.png"
+            "image": "pastry-muhammara-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 26
           }
         ],
-        "image": "muhammara-small-no-plate-20261013.png",
+        "image": "pastry-muhammara-small-round-20261114.png",
         "imageKind": "food",
         "imageSize": "صغير"
       },
@@ -334,7 +334,7 @@ window.MENU_DATA = [
           {
             "size": "صغير",
             "price": 8,
-            "image": "honey-small-no-plate-20261013.png"
+            "image": "pastry-honey-small-round-20261114.png"
           },
           {
             "size": "وسط",
@@ -345,7 +345,7 @@ window.MENU_DATA = [
             "price": 29
           }
         ],
-        "image": "honey-small-no-plate-20261013.png",
+        "image": "pastry-honey-small-round-20261114.png",
         "imageKind": "food",
         "imageSize": "صغير"
       },
@@ -359,14 +359,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 16,
-            "image": "egg-cheese-medium-no-plate-20261013.png"
+            "image": "pastry-egg-cheese-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 30
           }
         ],
-        "image": "egg-cheese-medium-no-plate-20261013.png",
+        "image": "pastry-egg-cheese-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -380,14 +380,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 18,
-            "image": "shawarma-medium-no-plate-20261013.png"
+            "image": "pastry-shawarma-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 36
           }
         ],
-        "image": "shawarma-medium-no-plate-20261013.png",
+        "image": "pastry-shawarma-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -401,14 +401,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 19,
-            "image": "shawarma-medium-no-plate-20261013.png"
+            "image": "pastry-shawarma-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 37
           }
         ],
-        "image": "shawarma-medium-no-plate-20261013.png",
+        "image": "pastry-shawarma-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -422,14 +422,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 17,
-            "image": "chicken-medium-round-approved-20261018.png"
+            "image": "pastry-chicken-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 30
           }
         ],
-        "image": "chicken-medium-round-approved-20261018.png",
+        "image": "pastry-chicken-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -443,14 +443,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 18,
-            "image": "chicken-medium-round-approved-20261018.png"
+            "image": "pastry-chicken-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 31
           }
         ],
-        "image": "chicken-medium-round-approved-20261018.png",
+        "image": "pastry-chicken-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -464,14 +464,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 18,
-            "image": "chicken-medium-round-approved-20261018.png"
+            "image": "pastry-chicken-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 31
           }
         ],
-        "image": "chicken-medium-round-approved-20261018.png",
+        "image": "pastry-chicken-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -485,14 +485,14 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 20,
-            "image": "chicken-medium-round-approved-20261018.png"
+            "image": "pastry-chicken-medium-round-20261114.png"
           },
           {
             "size": "كبير",
             "price": 34
           }
         ],
-        "image": "chicken-medium-round-approved-20261018.png",
+        "image": "pastry-chicken-medium-round-20261114.png",
         "imageSize": "وسط",
         "imageKind": "food"
       },
@@ -575,7 +575,7 @@ window.MENU_DATA = [
           {
             "size": "وسط",
             "price": 15,
-            "image": "cheese-honey-medium-approved-20261013.jpeg"
+            "image": "pastry-cheese-honey-medium-round-20261114.png"
           }
         ],
         "image": "cheese-honey-small-approved-20261013.jpeg",
@@ -619,10 +619,10 @@ window.MENU_DATA = [
           {
             "size": "السعر",
             "price": 10,
-            "image": "cheese-zaatar-olive-approved-20261018.png"
+            "image": "pastry-cheese-zaatar-olive-round-20261114.png"
           }
         ],
-        "image": "cheese-zaatar-olive-approved-20261018.png",
+        "image": "pastry-cheese-zaatar-olive-round-20261114.png",
         "imageSize": "",
         "imageKind": "food"
       }

@@ -14,11 +14,12 @@ function preparedPhotoMarkup(source, className, label = '') {
     return `<svg class="${className} prepared-photo" viewBox="${box.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${escapeHtml(label)}" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <filter id="${clipId}-edge" filterUnits="userSpaceOnUse" ${region} color-interpolation-filters="sRGB"><feMorphology operator="erode" radius="${1.0 * unit}"/><feGaussianBlur stdDeviation="${0.65 * unit}"/></filter>
-        <filter id="${clipId}-shadow" filterUnits="userSpaceOnUse" ${region} color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="${9 * unit}"/></filter>
+        <filter id="${clipId}-shadow" filterUnits="userSpaceOnUse" ${region} color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="${7 * unit}" stdDeviation="${9 * unit}" flood-color="#211208" flood-opacity="0.40"/></filter>
         <mask id="${clipId}-soft" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" ${region} style="mask-type:alpha"><path d="${outline.path}" fill="white" filter="url(#${clipId}-edge)"/></mask>
       </defs>
-      <path d="${outline.path}" fill="#211208" opacity="0.40" transform="translate(0 ${7 * unit})" filter="url(#${clipId}-shadow)"/>
-      <image href="${escapeHtml(source)}" x="0" y="0" width="${outline.w}" height="${outline.h}" preserveAspectRatio="none" mask="url(#${clipId}-soft)"/>
+      <g filter="url(#${clipId}-shadow)">
+        <image href="${escapeHtml(source)}" x="0" y="0" width="${outline.w}" height="${outline.h}" preserveAspectRatio="none" mask="url(#${clipId}-soft)"/>
+      </g>
     </svg>`;
   }
   return `<svg class="${className} prepared-photo" viewBox="${outline.box.join(' ')}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${escapeHtml(label)}" xmlns="http://www.w3.org/2000/svg">
