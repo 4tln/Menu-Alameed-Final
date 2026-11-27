@@ -264,7 +264,8 @@ window.MENU_DATA = [
           },
           {
             "size": "كبير",
-            "price": 22
+            "price": 22,
+            "image": "zaatar-large-approved-20261127.png"
           }
         ],
         "image": "pastry-zaatar-small-round-20261114.png",
@@ -354,7 +355,8 @@ window.MENU_DATA = [
         "variants": [
           {
             "size": "صغير",
-            "price": 9
+            "price": 9,
+            "image": "egg-cheese-small-approved-20261127.png"
           },
           {
             "size": "وسط",
@@ -1062,14 +1064,15 @@ window.MENU_DATA = [
           {
             "size": "صغير",
             "price": 18,
-            "image": "arabi-red-v5.jpg"
+            "image": "red-arabi-small-approved-20261127.png"
           },
           {
             "size": "كبير",
-            "price": 33
+            "price": 33,
+            "image": "red-arabi-large-approved-20261127.png"
           }
         ],
-        "image": "arabi-red-v5.jpg",
+        "image": "red-arabi-small-approved-20261127.png",
         "imageKind": "food",
         "imageSize": "صغير"
       },
@@ -1780,13 +1783,15 @@ window.MENU_DATA = [
         "imageKind": "food"
       },
       {
-        "name": "شطة بيت",
+        "name": "شطة البيت الحارة",
         "variants": [
           {
             "size": "السعر",
             "price": 3
           }
-        ]
+        ],
+        "image": "house-hot-sauce-approved-20261127.png",
+        "imageKind": "food"
       },
       {
         "name": "صحن ثوم",
@@ -1932,13 +1937,26 @@ window.MENU_DATA = [
         "imageKind": "food"
       },
       {
-        "name": "حلا بارد",
+        "name": "حلا الكراميل",
         "variants": [
           {
             "size": "السعر",
             "price": 5
           }
-        ]
+        ],
+        "image": "caramel-approved-20261127.png",
+        "imageKind": "food"
+      },
+      {
+        "name": "الأوريو",
+        "variants": [
+          {
+            "size": "السعر",
+            "price": 5
+          }
+        ],
+        "image": "oreo-approved-20261127.png",
+        "imageKind": "food"
       },
       {
         "name": "مرسى عادي",

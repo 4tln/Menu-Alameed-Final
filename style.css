@@ -5298,7 +5298,9 @@ html .prepared-photo,html .prepared-photo image {pointer-events:none;-webkit-use
 
 /* Edited round pizza photographs include their own natural alpha shadow. */
 html #menuArea img.catalog-photo[src*="-round-20261114"],
-html #productPhoto img.detail-photo[src*="-round-20261114"] {
+html #productPhoto img.detail-photo[src*="-round-20261114"],
+html #menuArea img.catalog-photo[src$="-20261127.png"],
+html #productPhoto img.detail-photo[src$="-20261127.png"] {
   background:var(--food-brown)!important;
   mix-blend-mode:normal!important;
   filter:none!important;
