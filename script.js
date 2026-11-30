@@ -992,6 +992,7 @@ function sendOrder(){
 function selectCategory(category){
   if(!window.MENU_DATA.some(section => section.category === category)) return;
   activeCategory = activeCategory === category ? "" : category;
+  setMenuLink(activeCategory);
   searchTerm = "";
   searchInput.value = "";
   renderTabs();
@@ -1008,6 +1009,7 @@ offersBadge?.addEventListener("click", () => selectCategory("العروض"));
 menuArea.addEventListener("click", event => {
   if(event.target.closest('[data-back-categories]')){
     activeCategory = "";
+    setMenuLink("");
     searchTerm = "";
     searchInput.value = "";
     renderTabs();
@@ -1087,16 +1089,25 @@ document.querySelectorAll('input[name="paymentMethod"]').forEach(input => {
 copyIbanBtn?.addEventListener("click", copyBankIban);
 openAlRajhiBtn?.addEventListener("click", prepareAlRajhiAppOpen);
 sendOrderBtn.addEventListener("click",sendOrder);
-shareBtn?.addEventListener("click", async () => {
-  try{
-    if(navigator.share){
-      await navigator.share({title:"مطعم فطائر العميد",url:location.href});
-    }else{
-      await navigator.clipboard.writeText(location.href);
-      showToast("تم نسخ رابط المنيو");
+async function shareCurrentMenuLink(){
+  const url = location.href;
+  if(navigator.share){
+    try {
+      await navigator.share({title:document.title, url});
+      return;
+    } catch(error) {
+      if(error.name === 'AbortError') return;
     }
-  }catch{}
-});
+  }
+  try {
+    await navigator.clipboard.writeText(url);
+    showToast("تم نسخ رابط المنيو");
+  } catch {
+    window.prompt(document.documentElement.lang === 'en' ? 'Copy link' : 'انسخ الرابط', url);
+  }
+}
+shareBtn?.addEventListener('click', shareCurrentMenuLink);
+document.getElementById('shareProductBtn').addEventListener('click', shareCurrentMenuLink);
 refreshBtn?.addEventListener("click", () => {
   refreshBtn.disabled = true;
   refreshBtn.setAttribute("aria-busy", "true");
@@ -1281,3 +1292,44 @@ updateCartUI();
     }
   }, true);
 })();
+
+function setMenuLink(category, item = ''){
+  const url = new URL(location.href);
+  for(const [key, value] of [['category', category], ['item', item]]){
+    if(value) url.searchParams.set(key, value);
+    else url.searchParams.delete(key);
+  }
+  if(url.href !== location.href) history.replaceState(history.state, '', url);
+}
+
+// All entry points, including search and product swipes, use the catalog opener.
+const openCatalogProduct = openProduct;
+openProduct = function(name, trigger){
+  openCatalogProduct(name, trigger);
+  const section = window.MENU_DATA.find(group => group.items.some(item => item.name === name));
+  if(section && productDialog.open) setMenuLink(section.category, name);
+};
+productDialog.addEventListener('close', () => {
+  if(!productDialog.open) setMenuLink(activeCategory);
+});
+
+function restoreMenuLink(){
+  const params = new URLSearchParams(location.search);
+  const section = window.MENU_DATA.find(group => group.category === params.get('category'));
+  if(productDialog.open) productDialog.close();
+  searchTerm = searchInput.value = '';
+  activeCategory = section?.category || '';
+  renderTabs();
+  renderMenu();
+  menuArea.scrollTop = 0;
+  const item = section?.items.find(entry => entry.name === params.get('item'));
+  if(item){
+    const trigger = Array.from(menuArea.querySelectorAll('[data-product]'))
+      .find(button => button.dataset.product === item.name);
+    openProduct(item.name, trigger);
+  } else {
+    setMenuLink(activeCategory);
+  }
+}
+if(new URLSearchParams(location.search).has('category') || new URLSearchParams(location.search).has('item')) restoreMenuLink();
+window.addEventListener('popstate', restoreMenuLink);
